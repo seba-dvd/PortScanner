@@ -218,3 +218,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Rapoarte de scanare: raman doar exemplele
+scanare_*.txt
+!scanare_127.0.0.1.txt
+!scanare_45.33.32.156.txt
